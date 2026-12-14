@@ -1,6 +1,6 @@
 # Tagsy Discord Bot
 
-[![Code Climate](https://codeclimate.com/github/tarto-dev/tagsy-discord.png)](https://codeclimate.com/github/tarto-dev/tagsy-discord)
+[![Code Climate](https://codeclimate.com/github/claralicious/tagsy-discord.png)](https://codeclimate.com/github/claralicious/tagsy-discord)
 [![MIT License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Discord bot](https://img.shields.io/badge/Discord-bot-7289da?logo=discord)](https://discord.com/oauth2/authorize?client_id=1224771846247809156&permissions=277025451008&scope=bot)
 [![Votes](https://top.gg/api/widget/upvotes/1224771846247809156.svg?noavatar=true)](https://top.gg/bot/1224771846247809156)
@@ -22,7 +22,7 @@ Table of Contents
 
 ## Invite Tagsy on your discord
 
-[![add tagsy round cursor](https://github.com/tarto-dev/tagsy-discord/assets/1745200/043035e1-bbad-4671-bdee-7db5acc3655e)](https://discord.com/oauth2/authorize?client_id=1224771846247809156&permissions=277025451008&scope=bot)
+[![add tagsy round cursor](https://github.com/claralicious/tagsy-discord/assets/1745200/043035e1-bbad-4671-bdee-7db5acc3655e)](https://discord.com/oauth2/authorize?client_id=1224771846247809156&permissions=277025451008&scope=bot)
 
 ## Features
 
@@ -32,7 +32,7 @@ Table of Contents
 - **Slash Commands Support**: Tagsy utilizes slash commands for an intuitive user experience, ensuring commands are easily discoverable and usable.
 - **Context Menus**: Integrates with Discord's context menus, providing a seamless user interface directly from messages.
 
-![Animation](https://github.com/tarto-dev/tagsy-discord/assets/1745200/30b5e1a9-d962-4715-bb47-7d8a14ead778)
+![Animation](https://github.com/claralicious/tagsy-discord/assets/1745200/30b5e1a9-d962-4715-bb47-7d8a14ead778)
 
 ## Setup
 
@@ -77,10 +77,10 @@ Interested in contributing? Great! Here's how you can set up the bot for develop
 
 We welcome contributions of all kinds from the community! Whether you're looking to add new features, fix bugs, improve documentation, or help with code reviews, there's always a way to contribute. Here are some ways you can get involved:
 
-- **Open Issues**: If you encounter a bug or have a suggestion for a new feature, please [open an issue](https://github.com/tarto-dev/tagsy-discord/issues/new) in the repository. Provide as much detail as you can, including steps to reproduce any bugs.
-- **Fix existing issues**: [Existing issues](https://github.com/tarto-dev/tagsy-discord/issues) exists to be fixed, heads to issues list, pick the one you want and start coding ! Some issues are opened for [newcomers and new developers](https://github.com/tarto-dev/tagsy-discord/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22).
-- **Review Code**: Take a look at [pull requests submitted by others](https://github.com/tarto-dev/tagsy-discord/pulls) and provide feedback. Code reviews are not only helpful for ensuring quality and consistency but also a great way to learn from others.
-- **Open Pull Requests**: Ready to contribute your changes? [Submit a pull request](https://github.com/tarto-dev/tagsy-discord/compare)! Make sure to describe your changes clearly and link to any relevant issues. Please also ensure your code follows the project's coding standards and passes all tests.
+- **Open Issues**: If you encounter a bug or have a suggestion for a new feature, please [open an issue](https://github.com/claralicious/tagsy-discord/issues/new) in the repository. Provide as much detail as you can, including steps to reproduce any bugs.
+- **Fix existing issues**: [Existing issues](https://github.com/claralicious/tagsy-discord/issues) exists to be fixed, heads to issues list, pick the one you want and start coding ! Some issues are opened for [newcomers and new developers](https://github.com/claralicious/tagsy-discord/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22).
+- **Review Code**: Take a look at [pull requests submitted by others](https://github.com/claralicious/tagsy-discord/pulls) and provide feedback. Code reviews are not only helpful for ensuring quality and consistency but also a great way to learn from others.
+- **Open Pull Requests**: Ready to contribute your changes? [Submit a pull request](https://github.com/claralicious/tagsy-discord/compare)! Make sure to describe your changes clearly and link to any relevant issues. Please also ensure your code follows the project's coding standards and passes all tests.
 
 
 1. Fork the repository and clone your fork to your local machine.
